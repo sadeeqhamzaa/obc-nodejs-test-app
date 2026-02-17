@@ -1,0 +1,13 @@
+{
+  "name": "obc-nodejs-test-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js test app for OBC deploy validation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "echo 'No build step needed'"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
